@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanterndeep — Escape the Flooded Vault</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #04100f radial-gradient(1200px 700px at 50% 38%, #0b2a28 0%, #04100f 70%);
+    overflow: hidden;
+    font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', serif;
+  }
+  #stage {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block;
+    border-radius: 14px;
+    box-shadow: 0 24px 80px rgba(0,0,0,.75), 0 0 0 1px rgba(255,196,96,.18), 0 0 90px rgba(20,120,110,.25);
+    background: #071a19;
+    touch-action: none;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
